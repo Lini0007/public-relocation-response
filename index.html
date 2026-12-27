@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>공공기관 2차 이전 여론과 대응</title>
+<meta name="description" content="2차 공공기관 지방이전 계획에 대한 지역별 반발을 언론 보도로 정리하고 대응 전략을 제안하는 페이지">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#f2f2f0);--sub:light-dark(#555,#b5b5b0);--line:light-dark(#d4d4d0,#3a3a38);--soft:light-dark(#f1f1ee,#1d1d1c);--hot:light-dark(#d63c10,#ff7a4d);--mid:light-dark(#111,#f2f2f0)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'IBM Plex Sans KR',sans-serif;word-break:keep-all;overflow-wrap:break-word}
+section,header,footer{padding:clamp(28px,5vw,60px) max(5vw,18px);max-width:1280px;margin:auto}
+section{border-top:4px solid var(--ink)}
+h1{font-size:clamp(31px,5.4vw,54px);line-height:1.15;letter-spacing:-.03em;margin:0 0 16px;max-width:17em}
+h2{font-size:clamp(25px,3.4vw,36px);line-height:1.2;letter-spacing:-.02em;margin:0 0 10px}
+h3{font-size:20px;line-height:1.35;margin:0 0 8px}
+p{margin:0 0 12px;max-width:44em}.sub{color:var(--sub)}small{font-size:14px;color:var(--sub)}
+a{color:inherit;text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+sup a{color:var(--hot);font-size:12px;text-decoration:none;padding:0 2px}
+ul{margin:0;padding-left:1.15em}li{margin-bottom:6px}
+dl{margin:0}dt{font-weight:700;font-size:14px;margin-top:12px}dd{margin:2px 0 0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:start}
+.map{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.map a{display:flex;flex-direction:column;justify-content:space-between;min-height:88px;padding:9px 11px;text-decoration:none;font-size:14px;line-height:1.25;border:2px solid var(--line)}
+.map b{font-size:30px;line-height:1}.map .h{background:#d63c10;border-color:#d63c10;color:#fff}.map .m{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px}.key i{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-1px;border:2px solid var(--line)}.key .h{background:#d63c10;border-color:#d63c10}.key .m{background:var(--ink);border-color:var(--ink)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}.nums b{display:block;font-size:clamp(28px,4vw,42px);line-height:1.1}.nums span{font-size:14px;color:var(--sub);display:block;line-height:1.4}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:24px}.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:20px}
+.g4>div{border-top:2px solid var(--ink);padding-top:12px}
+.fil{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}button{font:600 15px 'IBM Plex Sans KR',sans-serif;min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.reg{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1fr);gap:8px 34px;padding:24px 0;border-bottom:1px solid var(--line)}
+.reg h3{font-size:24px;margin:0}.reg .n{font-size:15px;color:var(--sub)}.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;margin-top:8px;border:2px solid var(--line)}.tag.h{background:#d63c10;border-color:#d63c10;color:#fff}.tag.m{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.do{background:var(--soft);padding:14px 18px}.do dt:first-child,.reg dt:first-child{margin-top:0}
+.st{display:grid;grid-template-columns:72px minmax(0,1.25fr) minmax(0,1fr);gap:8px 30px;padding:28px 0;border-bottom:1px solid var(--line)}.st>b{font-size:46px;line-height:1;color:var(--hot)}.st h3{font-size:23px}
+.tl{list-style:none;padding:0;margin-top:20px}.tl li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:4px 24px;padding:12px 0;border-bottom:1px solid var(--line);margin:0}.tl b{color:var(--hot)}
+.src{font-size:14px;columns:2;column-gap:40px}.src li{break-inside:avoid}
+[hidden]{display:none!important}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.reg,.st{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.g4,.g2{grid-template-columns:minmax(0,1fr)}.src{columns:1}.tl li{grid-template-columns:minmax(0,1fr)}.map{gap:4px}.map a{padding:7px;font-size:13px;min-height:76px}.map b{font-size:24px}}
+</style></head><body>
+<header><div class="top"><div>
+<h1>이전에는 찬성해도, 배치 결과에는 여야가 함께 반발한다</h1>
+<p>정부는 2026년 12월 23일 수도권 공공기관 174곳의 지방이전 계획을 발표했다. 앞선 9월 조사에서 이전 자체는 찬성이 많았다. 지금의 반발은 대부분 <b>왜 이렇게 나눴는지 설명이 없다</b>는 데 모인다.</p>
+<p>그래서 첫 대응은 새 혜택이 아니라 배치 근거 공개다. 확정안을 다시 나누기보다 아직 정해지지 않은 몫의 규칙을 먼저 세우는 편이 갈등을 줄일 가능성이 크다.</p>
+<div class="nums" id="nums"></div></div>
+<div><div class="map" id="map"></div>
+<div class="key"><span><i class="h"></i>강한 반발: 도 단위·시장이 전면 재검토 요구</span><span><i class="m"></i>부분 반발: 시군·시민단체가 공개 반발</span><span><i></i>대체로 환영</span></div>
+<small>숫자는 배정 기관 수. 합계 176곳에는 세종에서 부산으로 옮기는 2곳이 들어 있다. 경기는 내보내는 기관 수다. 강도 구분은 이 페이지의 판단이다.</small></div></div></header>
+
+<section><h2>반발은 네 갈래고, 처방도 다르다</h2><p class="sub">하나의 보상책으로 묶으면 어느 쪽도 풀리지 않는다.</p><div class="g4" id="types"></div></section>
+
+<section><h2>지역별 반발과 대응안</h2><p class="sub">흰 칸은 보도로 확인한 내용, 회색 칸은 이 페이지의 제안이다.</p>
+<div class="fil" id="fil"><button data-f="" aria-pressed="true">전체</button><button data-f="h" aria-pressed="false">강한 반발</button><button data-f="m" aria-pressed="false">부분 반발</button><button data-f="l" aria-pressed="false">대체로 환영</button></div><div id="regs"></div></section>
+
+<section><h2>대응 전략 여섯 가지</h2><p class="sub">급한 순서다. 정부(국무조정실·국토교통부·지방시대위원회)와 시도가 함께 움직이는 것을 전제로 쓴 제안이며, 정부 방침이 아니다.</p><div id="sts"></div></section>
+
+<section><h2>양쪽 논리를 함께 보기</h2><p class="sub">상대 주장을 정확히 옮길 수 있어야 설명도 통한다.</p><div class="g2" id="deb"></div></section>
+
+<section><h2>곧 받을 질문</h2><p class="sub">답할 수 있는 것과 아직 답이 없는 것을 구분해 두어야 한다.</p><div class="g2" id="qa"></div></section>
+
+<section><h2>놓치면 안 되는 날짜</h2><ul class="tl" id="tl"></ul></section>
+
+<section><h2>읽을 때 주의할 점</h2><ul>
+<li>조사 기준은 2026년 12월 27일, 발표 나흘 뒤다. 상황이 빠르게 바뀔 수 있다.</li>
+<li>발표 이후 전국 여론조사는 찾지 못했다. 단체장·의회·시민단체의 입장이 주민 전체 의견과 같다고 볼 수는 없다.</li>
+<li>영동권 조사(필요하다 85.1%)는 해당 지역 주민만 물은 결과로, 조사 기관과 방법을 확인하지 못했다.</li>
+<li>세수 감소액 같은 피해 규모는 이해당사자가 밝힌 수치라 따로 검증이 필요하다.</li></ul>
+<h3 style="margin-top:30px">출처</h3><ol class="src" id="src"></ol></section>
+<footer><small>공개된 언론 보도와 연구기관 자료로 만든 개인 분석이며 정부 공식 자료가 아니다.<br>with claude · <a href="https://github.com/lini0007">GitHub(@lini0007)</a></small></footer>
+<script src="data.js"></script>
+<script>{
+const $=i=>document.getElementById(i),ref=t=>t.replace(/\[(\d+)\]/g,(_,n)=>`<sup><a href="#s${n}" aria-label="출처 ${n}">${n}</a></sup>`),put=(i,h)=>$(i).innerHTML=ref(h);
+const T={h:'강한 반발',m:'부분 반발',l:'대체로 환영'},ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+put('nums',D.nums.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join(''));
+put('map',D.map.map(([n,c,k,id])=>`<a class="${k}" href="#${id}">${n}<b>${c}</b></a>`).join(''));
+put('types',D.types.map(([h,w,p,q])=>`<div><h3>${h}</h3><p><b>${w}</b></p><p>${p}</p><p class="sub">${q}</p></div>`).join(''));
+put('regs',D.regs.map(r=>`<article class="reg" id="${r.id}" data-k="${r.k}"><div><h3>${r.n}</h3><div class="n">${r.c}</div><span class="tag ${r.k}">${T[r.k]}</span></div><dl><dt>무슨 일이 있었나</dt><dd>${r.f}</dd><dt>요구</dt><dd>${r.w}</dd></dl><div class="do"><dl><dt>대응안</dt><dd>${ul(r.d)}</dd></dl></div></article>`).join(''));
+put('sts',D.sts.map(([h,p,a,o,m,x],i)=>`<article class="st"><b>${i+1}</b><div><h3>${h}</h3><p>${p}</p>${ul(a)}</div><dl><dt>누가, 언제</dt><dd>${o}</dd><dt>성공 기준</dt><dd>${m}</dd><dt>위험과 대비</dt><dd>${x}</dd></dl></article>`).join(''));
+put('deb',D.deb.map(([h,a,b])=>`<div><dl><dt>${h}</dt><dd><b>계획 쪽</b> ${a}</dd><dd><b>반대 쪽</b> ${b}</dd></dl></div>`).join(''));
+put('qa',D.qa.map(([q,a])=>`<div><dl><dt>${q}</dt><dd>${a}</dd></dl></div>`).join(''));
+put('tl',D.tl.map(([d,t])=>`<li><b>${d}</b><span>${t}</span></li>`).join(''));
+$('src').innerHTML=D.src.map(([n,u],i)=>`<li id="s${i+1}"><a href="${u}">${n}</a></li>`).join('');
+$('fil').onclick=e=>{const b=e.target.closest('button');if(!b)return;for(const x of $('fil').children)x.setAttribute('aria-pressed',x===b);document.querySelectorAll('.reg').forEach(r=>r.hidden=!!b.dataset.f&&r.dataset.k!==b.dataset.f)};
+$('map').onclick=()=>$('fil').children[0].click();
+}</script></body></html>
